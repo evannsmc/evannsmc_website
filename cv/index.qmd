@@ -153,7 +153,7 @@ body.quarto-dark .cv-button.primary { color: #0b1220; }
   <p class="cv-title">A Record of My Work.</p>
 
   <p class="cv-intro">
-    Last updated November 2026. View inline or download as PDF.
+    Last updated December 2026. View inline or download as PDF.
   </p>
 
   <p class="cv-section-heading">Résumé</p>

@@ -437,7 +437,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <hr>
 <section id="summary" class="level3">
 <h3 class="anchored" data-anchor-id="summary">Summary</h3>
-<p>Robotics PhD candidate in Dr.&nbsp;Samuel Coogan’s FACTS Lab at Georgia Tech, Fulbright Specialist, and year-round AI for Autonomy intern at Sandia National Laboratories. Specializes in safe autonomy, reinforcement learning, and real-time control. Proven track record of developing and deploying safe, computationally efficient planning and control methods for autonomous systems, with work published in leading peer-reviewed robotics and controls venues. Selected to the U.S. Department of State’s Fulbright Specialist Roster after spearheading an international research collaboration with a Brazilian partner institution and securing research funding for the work.</p>
+<p>Robotics PhD candidate in Dr.&nbsp;Samuel Coogan’s FACTS Lab at Georgia Tech, Fulbright Specialist, and year-round AI for Autonomy intern at Sandia National Laboratories. Specializes in safe autonomy and real-time control. Proven track record of developing and deploying safe, computationally efficient planning and control methods for autonomous systems, with work published in leading peer-reviewed robotics and controls venues. Selected to the U.S. Department of State’s Fulbright Specialist Roster after spearheading an international research collaboration with a Brazilian partner institution and securing research funding for the work.</p>
 <hr>
 </section>
 <section id="technical-skills" class="level3">
@@ -489,10 +489,11 @@ Honors Bachelor of Science in Electrical Engineering<br>
 <p><strong>Graduate Research Assistant</strong> — FACTS Lab (Advisor: Dr.&nbsp;Samuel Coogan), Georgia Institute of Technology | Atlanta, GA<br>
 <em>August 2022 - Present</em></p>
 <ul>
-<li>Deployed a novel Newton-Raphson-based tracking control law on a quadrotor, cutting error 59% on average versus PX4’s native tracker</li>
-<li>Outperformed NMPC on a quadrotor (5x faster computation, 3.6x less CPU energy) and a blimp (65x faster computation, 16x less CPU energy), with competitive quadrotor accuracy and 2.2x lower blimp error</li>
-<li>Created RTD-RAX, a receding-horizon safe trajectory planner that plans less conservatively than baselines and stays safe in high-disturbance scenarios where baselines crash</li>
-<li>Optimized and deployed Gaussian-process runtime assurance on a quadrotor for a 100 Hz control loop, landing safely in unknown wind from an industrial fan</li>
+<li>Deployed a novel Newton-Raphson-based control law on a quadrotor, cutting tracking error 59% on average versus PX4’s native controller</li>
+<li>Outperformed NMPC on a quadrotor and blimp: up to 65x faster computation, 16x less CPU energy, and competitive or better accuracy</li>
+<li>Created RTD-RAX, a receding-horizon safe trajectory planner that plans less conservatively than baselines and remains safe in high-disturbance scenarios where baselines crash</li>
+<li>Optimized and deployed Gaussian-process runtime assurance on a quadrotor at 100 Hz, landing safely in unknown wind from an industrial fan</li>
+<li>Created LIRRA, safe runtime assurance for STL specifications under uncertain dynamics and predicates that verifies learned plans to keep recursive-feasibility guarantees while running up to 83x faster than MILP baselines</li>
 <li>Built the lab’s real-time flight-test stack, enabling repeatable hardware validation</li>
 </ul>
 <p><strong>Teaching Assistant</strong> — Vertically Integrated Project in Robotics, Georgia Institute of Technology | Atlanta, GA<br>
@@ -524,7 +525,7 @@ Honors Bachelor of Science in Electrical Engineering<br>
 <h3 class="anchored" data-anchor-id="selected-publications">Selected Publications</h3>
 <ul>
 <li style="margin-bottom: 0.6em;">
-<strong>E. Morales-Cuadrado</strong><sup>*</sup>, X. Ni<sup>*</sup>, L. Baird, G. Chou, and S. Coogan. Submitted to <em>L4DC 2027</em>. <em><sup>*</sup>Equal contribution.</em> <em>(title redacted until the double-blind review process is complete)</em> <a href="../files/l4dc2027/27_L4DC_LIRRA.pdf"><em>preprint available.</em></a>
+<strong>E. Morales-Cuadrado</strong><sup>*</sup>, X. Ni<sup>*</sup>, L. Baird, G. Chou, and S. Coogan, “Skip the Solve: Learning-Accelerated Recursively Feasible Interval-STL for Runtime Assurance.” Submitted to <em>L4DC 2027</em>. <em><sup>*</sup>Equal contribution.</em> <a href="../files/l4dc2027/27_L4DC_LIRRA.pdf"><em>preprint available.</em></a>
 </li>
 <li style="margin-bottom: 0.6em;">
 <strong>E. Morales-Cuadrado</strong>, S. Coogan, Z. Kakish, and A. Parikh. Submitted to <em>2027 IEEE International Conference on Robotics and Automation (ICRA)</em>. <em>(title redacted until the double-blind review process is complete)</em>
@@ -542,10 +543,10 @@ M. Cao, A. Harapanahalli, <strong>E. Morales-Cuadrado</strong>, and S. Coogan, �
 L. Baird, <strong>E. Morales-Cuadrado</strong>, and S. Coogan, “Runtime Assurance for Uncertain Systems from Interval Signal Temporal Logic.” Submitted to IFAC Nonlinear Analysis: Hybrid Systems (NAHS), 2025. <em>(under revision)</em> <a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6168587"><em>preprint available.</em></a>
 </li>
 <li style="margin-bottom: 0.6em;">
-<strong>E. Morales-Cuadrado</strong>, L. Baird, Y. Wardi, and S. Coogan, “Lightweight Tracking Control for Computationally Constrained Aerial Systems with the Newton-Raphson Method.” <a href="https://ieeexplore.ieee.org/document/11551283"><em>IEEE Transactions on Control Systems Technology (TCST)</em></a>, 2026. <em>(<a href="https://arxiv.org/abs/2508.14185">preprint</a> also available)</em>
+<strong>E. Morales-Cuadrado</strong>, L. Baird, Y. Wardi, and S. Coogan, “Lightweight Tracking Control for Computationally Constrained Aerial Systems with the Newton-Raphson Method.” <a href="https://ieeexplore.ieee.org/document/11551283"><em>IEEE Transactions on Control Systems Technology (TCST)</em></a>, 2026. <a href="https://arxiv.org/abs/2508.14185"><em>preprint available.</em></a>
 </li>
 <li style="margin-bottom: 0.6em;">
-<strong>E. Morales-Cuadrado</strong>, C. Llanes, Y. Wardi, and S. Coogan, “Newton-Raphson Flow for Aggressive Quadrotor Tracking Control.” <a href="https://ieeexplore.ieee.org/document/10644692"><em>2024 American Control Conference (ACC)</em></a>. <em>(<a href="https://arxiv.org/abs/2408.11197">preprint</a> also available)</em>
+<strong>E. Morales-Cuadrado</strong>, C. Llanes, Y. Wardi, and S. Coogan, “Newton-Raphson Flow for Aggressive Quadrotor Tracking Control.” <a href="https://ieeexplore.ieee.org/document/10644692"><em>2024 American Control Conference (ACC)</em></a>. <a href="https://arxiv.org/abs/2408.11197"><em>preprint available.</em></a>
 </li>
 </ul>
 <hr>
