@@ -1183,6 +1183,35 @@ body.quarto-dark .btn-outline-primary:focus {
   color: #bfdbfe;
 }
 
+/* Preprint (.btn-preprint): green outline, the lighter partner of the solid
+   green paper button it sits beside. Its own class (not .btn-outline-secondary)
+   so the grey CV "Back" buttons keep their style. */
+.btn-preprint {
+  background-color: #f0fdf4;
+  border: 1px solid #16a34a;
+  color: #15803d;
+}
+
+.btn-preprint:hover,
+.btn-preprint:focus {
+  background-color: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+body.quarto-dark .btn-preprint {
+  background-color: transparent;
+  border-color: rgba(74, 222, 128, 0.45);
+  color: #86efac;
+}
+
+body.quarto-dark .btn-preprint:hover,
+body.quarto-dark .btn-preprint:focus {
+  background-color: rgba(74, 222, 128, 0.2);
+  border-color: rgba(74, 222, 128, 0.6);
+  color: #bbf7d0;
+}
+
 /* ---------------------------------------------------------------------------
    Restore <strong> / <b> emphasis.
 
